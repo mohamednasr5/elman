@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://dalilmanzala.com/place/mhmd-arfat-lltswyk-alrkmy/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dalilmanzala.com/place/mhmd-arfat-lltswyk-alrkmy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dalilmanzala.com/en/place/mhmd-arfat-lltswyk-alrkmy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dalilmanzala.com/place/mhmd-arfat-lltswyk-alrkmy/"/>
+    <image:image>
+      <image:loc>https://dalilmanzala.com/api/r2/places/1788992708089-zxxw1sa.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://dalilmanzala.com/place/ayada-dktwr-hsham-abd-algwad/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dalilmanzala.com/place/ayada-dktwr-hsham-abd-algwad/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dalilmanzala.com/en/place/ayada-dktwr-hsham-abd-algwad/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dalilmanzala.com/place/ayada-dktwr-hsham-abd-algwad/"/>
+    <image:image>
+      <image:loc>https://dalilmanzala.com/api/r2/places/1789265723788-nu57qdl.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://dalilmanzala.com/place/mtbkh-eyma-llaakl/</loc>
     <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
@@ -106,18 +130,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dalilmanzala.com/place/ahmd-bkr-lsyana-alahhza-alkhrbayya/"/>
     <image:image>
       <image:loc>https://dalilmanzala.com/api/r2/places/1788789621970-ikvttfx.webp</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://dalilmanzala.com/place/ayada-dktwr-hsham-abd-algwad/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://dalilmanzala.com/place/ayada-dktwr-hsham-abd-algwad/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dalilmanzala.com/en/place/ayada-dktwr-hsham-abd-algwad/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dalilmanzala.com/place/ayada-dktwr-hsham-abd-algwad/"/>
-    <image:image>
-      <image:loc>https://dalilmanzala.com/api/r2/places/1789265723788-nu57qdl.webp</image:loc>
     </image:image>
   </url>
   <url>
@@ -517,18 +529,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://dalilmanzala.com/place/mhmd-arfat-lltswyk-alrkmy/</loc>
-    <lastmod>2026-11-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://dalilmanzala.com/place/mhmd-arfat-lltswyk-alrkmy/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dalilmanzala.com/en/place/mhmd-arfat-lltswyk-alrkmy/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dalilmanzala.com/place/mhmd-arfat-lltswyk-alrkmy/"/>
-    <image:image>
-      <image:loc>https://dalilmanzala.com/api/r2/places/1788992708089-zxxw1sa.webp</image:loc>
-    </image:image>
-  </url>
-  <url>
     <loc>https://dalilmanzala.com/place/makyna-alsraf-alaaly-albnk-alahly-almsry-h2t3PS/</loc>
     <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
@@ -826,6 +826,102 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dalilmanzala.com/place/shrka-abna-alsawy-ltgara-almwad-alghzayya-balgmla/"/>
     <image:image>
       <image:loc>https://dalilmanzala.com/api/r2/places/1788533283133-6e9eoxt.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://dalilmanzala.com/place/hdana-alfrkan/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dalilmanzala.com/place/hdana-alfrkan/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dalilmanzala.com/en/place/hdana-alfrkan/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dalilmanzala.com/place/hdana-alfrkan/"/>
+    <image:image>
+      <image:loc>https://dalilmanzala.com/api/r2/places/1789092348117-tmnwojs.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://dalilmanzala.com/place/mlaha-gwdy-land/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dalilmanzala.com/place/mlaha-gwdy-land/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dalilmanzala.com/en/place/mlaha-gwdy-land/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dalilmanzala.com/place/mlaha-gwdy-land/"/>
+    <image:image>
+      <image:loc>https://dalilmanzala.com/api/r2/places/1789188146713-0slrns2.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://dalilmanzala.com/place/almlkh-llmlabs-algahza/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dalilmanzala.com/place/almlkh-llmlabs-algahza/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dalilmanzala.com/en/place/almlkh-llmlabs-algahza/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dalilmanzala.com/place/almlkh-llmlabs-algahza/"/>
+    <image:image>
+      <image:loc>https://dalilmanzala.com/api/r2/places/1789340873580-90bgu89.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://dalilmanzala.com/place/dktwr-mhmd-hmdy-mshmsh/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dalilmanzala.com/place/dktwr-mhmd-hmdy-mshmsh/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dalilmanzala.com/en/place/dktwr-mhmd-hmdy-mshmsh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dalilmanzala.com/place/dktwr-mhmd-hmdy-mshmsh/"/>
+    <image:image>
+      <image:loc>https://dalilmanzala.com/api/r2/places/1789445402921-0bxaekb.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://dalilmanzala.com/place/dktwra-nwra-mhmd-hmza-dyf-zfSnwX/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dalilmanzala.com/place/dktwra-nwra-mhmd-hmza-dyf-zfSnwX/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dalilmanzala.com/en/place/dktwra-nwra-mhmd-hmza-dyf-zfSnwX/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dalilmanzala.com/place/dktwra-nwra-mhmd-hmza-dyf-zfSnwX/"/>
+    <image:image>
+      <image:loc>https://dalilmanzala.com/api/r2/places/1788377033366-9frylid.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://dalilmanzala.com/place/mkh-lkhdmat-almhmwl/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dalilmanzala.com/place/mkh-lkhdmat-almhmwl/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dalilmanzala.com/en/place/mkh-lkhdmat-almhmwl/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dalilmanzala.com/place/mkh-lkhdmat-almhmwl/"/>
+    <image:image>
+      <image:loc>https://dalilmanzala.com/api/r2/places/1789597350042-kre2mqi.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://dalilmanzala.com/place/fthy-aldawdy-hmad-alsbak/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dalilmanzala.com/place/fthy-aldawdy-hmad-alsbak/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dalilmanzala.com/en/place/fthy-aldawdy-hmad-alsbak/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dalilmanzala.com/place/fthy-aldawdy-hmad-alsbak/"/>
+    <image:image>
+      <image:loc>https://dalilmanzala.com/api/r2/places/1789075324977-2wot4ys.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://dalilmanzala.com/place/ayada-dktwr-aslam-tahr-llaywn/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dalilmanzala.com/place/ayada-dktwr-aslam-tahr-llaywn/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dalilmanzala.com/en/place/ayada-dktwr-aslam-tahr-llaywn/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dalilmanzala.com/place/ayada-dktwr-aslam-tahr-llaywn/"/>
+    <image:image>
+      <image:loc>https://dalilmanzala.com/api/r2/places/1793699563751-vvqqznn.webp</image:loc>
     </image:image>
   </url>
   <url>
@@ -1138,18 +1234,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dalilmanzala.com/place/alkyal-lladwat-almnzlya/"/>
     <image:image>
       <image:loc>https://dalilmanzala.com/api/r2/places/1789326849996-6slrbpr.webp</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://dalilmanzala.com/place/mlaha-gwdy-land/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://dalilmanzala.com/place/mlaha-gwdy-land/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dalilmanzala.com/en/place/mlaha-gwdy-land/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dalilmanzala.com/place/mlaha-gwdy-land/"/>
-    <image:image>
-      <image:loc>https://dalilmanzala.com/api/r2/places/1789188146713-0slrns2.webp</image:loc>
     </image:image>
   </url>
   <url>
@@ -1633,18 +1717,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://dalilmanzala.com/place/mkh-lkhdmat-almhmwl/</loc>
-    <lastmod>2026-11-29</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://dalilmanzala.com/place/mkh-lkhdmat-almhmwl/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dalilmanzala.com/en/place/mkh-lkhdmat-almhmwl/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dalilmanzala.com/place/mkh-lkhdmat-almhmwl/"/>
-    <image:image>
-      <image:loc>https://dalilmanzala.com/api/r2/places/1789597350042-kre2mqi.webp</image:loc>
-    </image:image>
-  </url>
-  <url>
     <loc>https://dalilmanzala.com/place/ahmd-alatrsh-ldykwrat-algbs-alhdytha/</loc>
     <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
@@ -1978,18 +2050,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dalilmanzala.com/place/fyla-fhyd-25kNjZ/"/>
     <image:image>
       <image:loc>https://dalilmanzala.com/api/r2/places/1787995953899-8gkqvjt.webp</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://dalilmanzala.com/place/ayada-dktwr-aslam-tahr-llaywn/</loc>
-    <lastmod>2026-11-29</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://dalilmanzala.com/place/ayada-dktwr-aslam-tahr-llaywn/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dalilmanzala.com/en/place/ayada-dktwr-aslam-tahr-llaywn/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dalilmanzala.com/place/ayada-dktwr-aslam-tahr-llaywn/"/>
-    <image:image>
-      <image:loc>https://dalilmanzala.com/api/r2/places/1793699563751-vvqqznn.webp</image:loc>
     </image:image>
   </url>
   <url>
@@ -2497,18 +2557,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://dalilmanzala.com/place/almlkh-llmlabs-algahza/</loc>
-    <lastmod>2026-11-29</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://dalilmanzala.com/place/almlkh-llmlabs-algahza/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dalilmanzala.com/en/place/almlkh-llmlabs-algahza/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dalilmanzala.com/place/almlkh-llmlabs-algahza/"/>
-    <image:image>
-      <image:loc>https://dalilmanzala.com/api/r2/places/1789340873580-90bgu89.webp</image:loc>
-    </image:image>
-  </url>
-  <url>
     <loc>https://dalilmanzala.com/place/almazwna-daa-alslamwny/</loc>
     <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
@@ -2566,18 +2614,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dalilmanzala.com/place/abayat-st-alhsn/"/>
     <image:image>
       <image:loc>https://dalilmanzala.com/api/r2/places/1789340552543-8ha7ebg.webp</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://dalilmanzala.com/place/fthy-aldawdy-hmad-alsbak/</loc>
-    <lastmod>2026-11-29</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://dalilmanzala.com/place/fthy-aldawdy-hmad-alsbak/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dalilmanzala.com/en/place/fthy-aldawdy-hmad-alsbak/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dalilmanzala.com/place/fthy-aldawdy-hmad-alsbak/"/>
-    <image:image>
-      <image:loc>https://dalilmanzala.com/api/r2/places/1789075324977-2wot4ys.webp</image:loc>
     </image:image>
   </url>
   <url>
@@ -2662,18 +2698,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dalilmanzala.com/place/shrka-alhdad-llaghza-alkhrbayya-bgwar-algama-algdyd-branch-2/"/>
     <image:image>
       <image:loc>https://dalilmanzala.com/api/r2/places/1789068243038-5tae0dv.webp</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://dalilmanzala.com/place/dktwr-mhmd-hmdy-mshmsh/</loc>
-    <lastmod>2026-11-29</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://dalilmanzala.com/place/dktwr-mhmd-hmdy-mshmsh/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dalilmanzala.com/en/place/dktwr-mhmd-hmdy-mshmsh/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dalilmanzala.com/place/dktwr-mhmd-hmdy-mshmsh/"/>
-    <image:image>
-      <image:loc>https://dalilmanzala.com/api/r2/places/1789445402921-0bxaekb.webp</image:loc>
     </image:image>
   </url>
   <url>
@@ -2914,18 +2938,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dalilmanzala.com/place/sydlya-rhmw/"/>
     <image:image>
       <image:loc>https://dalilmanzala.com/api/r2/places/1789720772619-3qafnxd.webp</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://dalilmanzala.com/place/dktwra-nwra-mhmd-hmza-dyf-zfSnwX/</loc>
-    <lastmod>2026-11-28</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://dalilmanzala.com/place/dktwra-nwra-mhmd-hmza-dyf-zfSnwX/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dalilmanzala.com/en/place/dktwra-nwra-mhmd-hmza-dyf-zfSnwX/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dalilmanzala.com/place/dktwra-nwra-mhmd-hmza-dyf-zfSnwX/"/>
-    <image:image>
-      <image:loc>https://dalilmanzala.com/api/r2/places/1788377033366-9frylid.webp</image:loc>
     </image:image>
   </url>
   <url>
@@ -3202,18 +3214,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dalilmanzala.com/place/abw-salh-llhwatf/"/>
     <image:image>
       <image:loc>https://dalilmanzala.com/api/r2/places/1790038066055-a7np36c.webp</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://dalilmanzala.com/place/hdana-alfrkan/</loc>
-    <lastmod>2026-11-28</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://dalilmanzala.com/place/hdana-alfrkan/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dalilmanzala.com/en/place/hdana-alfrkan/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dalilmanzala.com/place/hdana-alfrkan/"/>
-    <image:image>
-      <image:loc>https://dalilmanzala.com/api/r2/places/1789092348117-tmnwojs.webp</image:loc>
     </image:image>
   </url>
   <url>
@@ -5587,6 +5587,30 @@
     </image:image>
   </url>
   <url>
+    <loc>https://dalilmanzala.com/place/mrkz-aktyf-llalag-altbyay-waltahyl-waltghzya-alalagya/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dalilmanzala.com/place/mrkz-aktyf-llalag-altbyay-waltahyl-waltghzya-alalagya/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dalilmanzala.com/en/place/mrkz-aktyf-llalag-altbyay-waltahyl-waltghzya-alalagya/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dalilmanzala.com/place/mrkz-aktyf-llalag-altbyay-waltahyl-waltghzya-alalagya/"/>
+    <image:image>
+      <image:loc>https://dalilmanzala.com/api/r2/places/1788992046819-mqum6kt.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://dalilmanzala.com/place/almalm-rgb-alkrdawy/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dalilmanzala.com/place/almalm-rgb-alkrdawy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dalilmanzala.com/en/place/almalm-rgb-alkrdawy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dalilmanzala.com/place/almalm-rgb-alkrdawy/"/>
+    <image:image>
+      <image:loc>https://dalilmanzala.com/api/r2/places/1788991567726-kid09k5.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://dalilmanzala.com/place/nbyl-hnh-lltgarh/</loc>
     <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
@@ -5743,18 +5767,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://dalilmanzala.com/place/almalm-rgb-alkrdawy/</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://dalilmanzala.com/place/almalm-rgb-alkrdawy/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dalilmanzala.com/en/place/almalm-rgb-alkrdawy/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dalilmanzala.com/place/almalm-rgb-alkrdawy/"/>
-    <image:image>
-      <image:loc>https://dalilmanzala.com/api/r2/places/1788991567726-kid09k5.webp</image:loc>
-    </image:image>
-  </url>
-  <url>
     <loc>https://dalilmanzala.com/place/gmal-hmad-almblt/</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
@@ -5788,18 +5800,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dalilmanzala.com/place/ayd-hmad-almblt/"/>
     <image:image>
       <image:loc>https://dalilmanzala.com/api/r2/places/1788981380132-r6xzsht.webp</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://dalilmanzala.com/place/mrkz-aktyf-llalag-altbyay-waltahyl-waltghzya-alalagya/</loc>
-    <lastmod>2026-11-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://dalilmanzala.com/place/mrkz-aktyf-llalag-altbyay-waltahyl-waltghzya-alalagya/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dalilmanzala.com/en/place/mrkz-aktyf-llalag-altbyay-waltahyl-waltghzya-alalagya/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dalilmanzala.com/place/mrkz-aktyf-llalag-altbyay-waltahyl-waltghzya-alalagya/"/>
-    <image:image>
-      <image:loc>https://dalilmanzala.com/api/r2/places/1788992046819-mqum6kt.webp</image:loc>
     </image:image>
   </url>
   <url>
