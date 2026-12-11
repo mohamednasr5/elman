@@ -6491,9 +6491,18 @@ window.transferPlaceOwnershipAdmin = async (placeId) => {
   if (!place && adminCache.places) {
     place = Object.values(adminCache.places).find(p => p && (p._id === placeId || p.id === placeId));
   }
-  if (!place) {
-    place = await dbGet(`places/${placeId}`);
+  // Always prefer the authoritative Turso record over the admin UI cache.
+  // The cache can be stale and may not include newly edited phone fields.
+  try {
+    const fresh = await getAdminPlacesTurso({ limit: 1000 });
+    const freshPlace = fresh?.[placeId] || Object.values(fresh || {}).find(p =>
+      p && String(p.id || p._id || p._key) === String(placeId)
+    );
+    if (freshPlace) place = freshPlace;
+  } catch (err) {
+    console.warn('[editPlaceAdmin] Could not refresh place from Turso; using cache:', err?.message || err);
   }
+  if (!place) place = await dbGet(`places/${placeId}`);
   if (!place) {
     toast.error('لم يتم العثور على بيانات المكان');
     return;
@@ -6934,6 +6943,21 @@ window.editPlaceAdmin = async (placeId) => {
             },
             updatedAt: serverTimestamp()
           };
+          // Keep Egyptian contact numbers as text and normalize Arabic numerals.
+          const normalizeAdminContact = (value) => {
+            const digitMap = '٠١٢٣٤٥٦٧٨٩';
+            const persianDigitMap = '۰۱۲۳۴۵۶۷۸۹';
+            const digits = String(value ?? '')
+              .replace(/[٠-٩]/g, d => String(digitMap.indexOf(d)))
+              .replace(/[۰-۹]/g, d => String(persianDigitMap.indexOf(d)));
+            return digits.replace(/[^0-9+]/g, '').trim();
+          };
+          updates.phone = normalizeAdminContact(updates.phone);
+          updates.whatsapp = normalizeAdminContact(updates.whatsapp);
+          if (updates.phone.startsWith('+20')) updates.phone = '0' + updates.phone.slice(3);
+          else if (updates.phone.startsWith('20') && updates.phone.length >= 12) updates.phone = '0' + updates.phone.slice(2);
+          if (updates.whatsapp.startsWith('+20')) updates.whatsapp = '0' + updates.whatsapp.slice(3);
+          else if (updates.whatsapp.startsWith('20') && updates.whatsapp.length >= 12) updates.whatsapp = '0' + updates.whatsapp.slice(2);
 
           const mapsLinkVal = document.getElementById('aep-mapsLink')?.value.trim() || '';
           const addressVal = document.getElementById('aep-address')?.value.trim() || '';
@@ -6952,10 +6976,16 @@ window.editPlaceAdmin = async (placeId) => {
           }
 
           try {
-            await dbUpdate(`places/${placeId}`, updates);
-
-            // Sync to Turso & Invalidate Worker and Local Cache
+            // Single authoritative write: avoid racing a legacy write and the Worker sync.
             await syncPlaceToWorkerTurso(placeId, { ...place, ...updates, id: placeId, slug: place.slug || updates.slug });
+
+            // Verify that Turso persisted both contact fields before closing the editor.
+            const token = await getIdToken();
+            const verifyResponse = await api.get(`/api/places?id=${encodeURIComponent(placeId)}`, token);
+            const savedPlace = verifyResponse?.data || verifyResponse?.place || null;
+            if (!savedPlace || String(savedPlace.phone || '') !== String(updates.phone || '') || String(savedPlace.whatsapp || '') !== String(updates.whatsapp || '')) {
+              throw new Error('لم يؤكد الخادم حفظ رقم الهاتف والواتساب. لم يتم إغلاق نافذة التعديل.');
+            }
             await invalidateLocalPlaceCache(placeId, place.slug);
 
             if (adminCache.places && adminCache.places[placeId]) {
@@ -6968,6 +6998,7 @@ window.editPlaceAdmin = async (placeId) => {
 
             toast.success('تم حفظ وتحديث بيانات المكان بنجاح ✨');
             modal.close();
+            adminCache.places = null;
             switchAdminSection('places', false);
           } catch (err) {
             console.error(err);
